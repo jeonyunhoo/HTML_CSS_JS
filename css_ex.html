@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css 실습</title>
+    <!-- style: css 영역 -->
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        p{
+            color: blue;
+            font-weight: bold;
+            font-size: 20px;
+            font-style: italic;
+        }
+
+        .g-text{
+            color: gray;
+            font-weight: bold;
+        }
+
+        #s-text{
+            color: red;
+            font-size: 30px;
+            background-color: yellow;
+        }
+
+          a:link {
+            color: purple;
+            text-decoration: none;
+        }
+        a:visited {
+            color: green;
+        }
+        a:hover {
+            color: orange;
+            text-decoration: underline;
+        }
+        a:active {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h2>css 실습</h2>
+    <p>이것은 명시적 선택자 입니다. 파란색 글씨로 출력됩니다.</p>
+    <p class="g-text">이것은 클래스 선택자 입니다. 회색 글씨로 출력됩니다.</p>
+    <p id="s-text">이것은 ID 선택자 입니다. 빨간색 글씨로 출력됩니다. 노랑 바탕 </p>
+    <p style="color: green; background-color: black;">인라인 선택자 입니다.</p>
+    </body><h3>[테스트] 아래 링크에 마우스를 올리거나 눌러보세요</h3>
+    <a href="https://www.naver.com" target="_blank">네이버로 이동하기 링크</a>
+</body>
+</html>
